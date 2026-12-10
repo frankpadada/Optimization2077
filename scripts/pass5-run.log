@@ -1,0 +1,314 @@
+=== Pass 5: Transparency/Overdraw, Async Compute, Animation/Skinning, Post-Processing ===
+File size: 87607760 bytes (83.55 MB)
+
+Extracting printable strings...
+Total strings extracted: 2169771
+
+=== Matched 550 remaining-area strings ===
+
+Saved to: C:\APPS\Coding\Github Projects\Optimization2077\exe-matched-strings-part5.txt
+Total unique strings saved: 550
+
+--- AnimNode (270) ---
+  [71893368] animAnimNode_StaticSwitch
+  [71893400] animAnimNode_MotionTableSwitch
+  [71893736] animAnimNode_RuntimeSwitch
+  [71901280] animAnimNode_TwistConstraint
+  [71903456] animAnimNode_Ik2
+  [71903912] animAnimNode_HumanIk
+  [71907808] animAnimNode_StackTransformsExtender
+  [71908064] animAnimNode_StackTransformsShrinker
+  [71908104] animAnimNode_StackTracksExtender
+  [71908280] animAnimNode_StackTracksShrinker
+  [71912176] animAnimNode_AddIkRequest
+  [71912752] animAnimNode_AddSnapToTerrainIkRequest
+  [71915544] animAnimNode_RotationLimit
+  [71916832] animAnimNode_SimpleBounce
+  [71918736] animAnimNode_SetDrivenKey_InternalsSetDrivenKeyEntryProviderInline
+  [71919392] animAnimNode_SetBoneTransform
+  [71935448] animAnimNode_Sermo
+  [71944600] animAnimNode_FloorIkBase
+  [71944600] animAnimNode_FloorIk
+  [71965160] animAnimNode_BlendOverride
+  [71965376] animAnimNode_EyesReset
+  [71965400] animAnimNode_BlendByMaskDynamic
+  [71965456] animAnimNode_MaskReset
+  [71969776] animAnimNode_Base
+  [71969800] animNodeProfileTimerInfo
+  [71970072] animNodeProfileTimerMode
+  [71970160] animAnimNode_ParentConstraint
+  [71970392] animAnimNode_MultipleParentConstraint_ParentInfo
+  [71970392] animAnimNode_MultipleParentConstraint
+  [71980184] animAnimNode_MathExpressionFloat
+
+--- Exposure (78) ---
+  [71790888] PreExposure
+  [71791000] ExposureScale
+  [71791072] EnableAutoExposure
+  [72866536] ExposureAreaSettings
+  [72866560] m_exposureAdaptationSpeedUp
+  [72867000] ExposureCompensationAreaSettings
+  [72867040] ExposureCompensationOffsetAreaSettings
+  [72867104] m_exposureCompensationOffset
+  [72867136] m_exposureMax
+  [72867152] m_exposureCenterImportance
+  [72867184] m_exposureSkyImpact
+  [72867208] m_exposureMin
+  [72867224] m_exposurePercentageThresholdHigh
+  [72867104] m_exposureCompensation
+  [72867288] m_exposureAdaptationSpeedDown
+  [72867320] m_exposurePercentageThresholdLow
+  [72872592] m_exposureScale
+  [72872608] m_exposureIBL
+  [72866560] m_exposure
+  [73034024] AIExposureMethodType
+  [73034752] gamedataAIExposureMethodType
+  [73034848] gamedataAIExposureMethodType_Record
+  [73034856] AIExposureMethodType_Record
+  [73094864] CheckExposure
+  [73097808] .checkExposure
+  [73272272] CheckChosenExposureMethod
+  [73272912] GetCheckChosenExposureMethodItem
+  [73272952] GetCheckChosenExposureMethodCount
+  [73272992] CoverExposureMethods
+  [73273016] CheckChosenExposureMethodContains
+
+--- DLSS (36) ---
+  [71791040] DLSSFrameGen
+  [71791120] DLSSDynMultiFrameGeneration
+  [71791168] DLSSMultiFrameGeneration
+  [71807472] DLSS_BackendPreset
+  [71807496] DLSS_UNSUPPORTED
+  [71807720] DLSS_NewSharpness
+  [71807744] DLSS_MultiFrameGeneration
+  [71807776] DLSS_DynamicMultiFrameGeneration_TargetFPS
+  [71809360] UI-Settings-Video-Advanced-DLSS_SuperResolution
+  [71809912] UI-Settings-Video-Advanced-DLSS_FrameGeneration
+  [72708552] dlssSharpness
+  [72708568] dlssQuality
+  [72760272] m_DLSSMultiFrameGenFrameToGenerate
+  [72760312] m_DLSSMultiFrameGenEnabled
+  [72760376] m_DLSSQuality
+  [72760392] m_DLSSDEnabled
+  [72760408] m_DLSSFrameGenEnabled
+  [72760432] m_DLSSSharpness
+  [72760480] m_DLSSPreset
+  [72760496] m_DLSSEnabled
+  [72761712] Frame index, Frame time (ms), DLSS Frame Generation (ms), FSR3 Frame Generation (ms), XeSS Frame Generation (ms), CPU memory (MB), GPU memory (MB)
+  [77204616] /graphics/dlss
+  [77209432] CRenderNode_ApplyDLSS
+  [77220832] DLSSDTransparentGuide
+  [77220856] DLSSDSeparateParticleColor
+  [77252192] UI-Settings-Video-Advanced-DLSS_MultiFrameGeneration_X3
+  [77252248] UI-Settings-Video-Advanced-DLSS_MultiFrameGeneration_X2
+  [77252304] UI-Settings-Video-Advanced-DLSS_MultiFrameGeneration_Dynamic
+  [77252392] UI-Settings-Video-Advanced-DLSS_MultiFrameGeneration_X6
+  [77252448] UI-Settings-Video-Advanced-DLSS_MultiFrameGeneration_X5
+
+--- FSR (29) ---
+  [71801312] EMM_MaskReactivityFSR2
+  [71807520] FSR4_UNSUPPORTED
+  [71807640] FSR2_Sharpness
+  [71807656] FSR3_Sharpness
+  [71807672] FSR3_FrameGeneration
+  [71807912] FSR4_FrameGeneration
+  [71807936] FSR4_Sharpness
+  [71807992] FSR_AntiLag2Mode
+  [71809408] UI-Settings-Video-Advanced-FSR2
+  [71809440] UI-Settings-Video-Advanced-FSR4
+  [71809960] UI-Settings-Video-Advanced-FSR3_FrameGeneration
+  [71810280] UI-Settings-Video-Advanced-FSR4_FrameGeneration
+  [72760344] m_FSR2Quality
+  [72760360] m_FSR2Enabled
+  [72760728] m_FSR4Enabled
+  [72760744] m_FSR3FrameGenEnabled
+  [72760768] m_FSR4Sharpness
+  [72760784] m_FSR4Quality
+  [72760800] m_FSR3Enabled
+  [72760816] m_FSR2Sharpness
+  [72760832] m_FSR3Sharpness
+  [72760848] m_FSR3Quality
+  [72761072] m_FSREnabled
+  [72761136] m_FSRQuality
+  [72760746] FSR3FrameGen
+  [77216888] CRenderNode_ApplyFSR3
+  [77216912] CRenderNode_ApplyFSR2
+  [77241080] FSR3CustomData
+  [77241592] FSR2CustomData
+
+--- Tonemap (22) ---
+  [71769528] ITonemappingMode
+  [71769568] TonemappingModeLottes
+  [71769592] TonemappingModeLinear
+  [71769696] TonemappingModeACES
+  [71769720] TonemappingModeACESApprox
+  [71769752] TonemappingModeLottesACES
+  [71769856] STonemappingACESParams
+  [71769960] STonemappingACESParamsSDR
+  [71770008] m_tonemapLuminance
+  [71770048] STonemappingACESParamsHDR
+  [71769529] Tonemapping
+  [71807088] TonemappingMidpoint
+  [71807176] TonemappingMidpoint_Alt
+  [72866960] TonemappingAreaSettings
+  [73938000] effectTonemappingPlayData
+  [73938032] effectTrackItemTonemapping
+  [77220000] CRenderNode_GenerateTonemappingLUT
+  [77221160] CRenderNode_ApplyBloomAndTonemapping
+  [77256816] SaveTonemappingEffectContext
+  [77256848] RestoreTonemappingEffectContext
+  [77256880] UpdateTonemappingEffectContext
+  [77484376] Rendering/Debug/Postprocess/DisableTonemapping
+
+--- XeSS (17) ---
+  [71809472] UI-Settings-Video-Advanced-XeSS
+  [71810328] UI-Settings-Video-Advanced-XeSS_FrameGeneration
+  [72760656] m_XeSSQuality
+  [72760672] m_XeSSEnabled
+  [72760688] m_XeSSFrameGenEnabled
+  [72760712] m_XeSSSharpness
+  [80468986] xessDestroyContext
+  [80469008] xessD3D12CreateContext
+  [80469034] xessSetContextParameterF
+  [80469062] xessSetVelocityScale
+  [80469086] xessD3D12Init
+  [80469102] xessGetVersion
+  [80469120] xessGetInputResolution
+  [80469146] xessIsOptimalDriver
+  [80469168] xessD3D12Execute
+  [80469186] libxess.dll
+  [80470224] libxess_fg.dll
+
+--- Translucenc (16) ---
+  [71787480] CharacterSubsurfaceTranslucency
+  [71800560] EMM_SurfaceTranslucency
+  [77221640] CRenderNode_RenderSkinBackDepthForTranslucency
+  [77264752] renderstage_skin_translucency
+  [77567488] SIGMA_ShadowTranslucency_SplitScreen.cs
+  [77567528] SIGMA_ShadowTranslucency - Split screen
+  [77567568] SIGMA_ShadowTranslucency_TemporalStabilization.cs
+  [77567624] SIGMA_ShadowTranslucency - Temporal stabilization
+  [77567680] SIGMA_ShadowTranslucency_PostBlur.cs
+  [77567720] SIGMA_ShadowTranslucency - Post-blur
+  [77567760] SIGMA_ShadowTranslucency_Blur.cs
+  [77567800] SIGMA_ShadowTranslucency - Blur
+  [77567832] SIGMA_ShadowTranslucency - Copy
+  [77567864] SIGMA_ShadowTranslucency - Smooth tiles
+  [77567904] SIGMA_ShadowTranslucency_ClassifyTiles.cs
+  [77567952] SIGMA_ShadowTranslucency - Classify tiles
+
+--- chromaticAberration (13) ---
+  [71767672] m_chromaticAberrationStrength
+  [71787088] ChromaticAberration
+  [71767674] chromaticAberrationStrength
+  [72870224] m_chromaticAberrationExp
+  [72870280] m_chromaticAberrationMargin
+  [72870312] m_chromaticAberrationSize
+  [72870344] ChromaticAberrationAreaSettings
+  [72870376] m_chromaticAberrationEnabled
+  [73958776] m_chromaticAberrationOffset
+  [73958808] effectChromaticAberrationPlayData
+  [73958848] effectTrackItemChromaticAberration
+  [76805432] UI-PhotoMode-MenuItemChromaticAberration
+  [77256296] UpdateChromaticAberrationEffectContext
+
+--- MotionBlur (11) ---
+  [71787160] MotionBlur
+  [71790872] MotionBlurScale
+  [71828608] MVF_ParticleMotionBlur
+  [72661104] CParticleDrawerMotionBlur
+  [72868704] MotionBlurAreaSettings
+  [73941688] effectMotionBlurScalePlayData
+  [73941720] effectTrackItemMotionBlurScale
+  [74025352] m_motionBlur
+  [74051056] m_motionBlurScale
+  [77224504] DoF_MotionBlur
+  [77256512] UpdateMotionBlurScaleEffectContext
+
+--- Overdraw (11) ---
+  [71777016] FEATFLAG_Overdraw
+  [71800136] EMM_ParticleOverdraw
+  [71800160] EMM_OverdrawSeethrough
+  [71800160] EMM_Overdraw
+  [71800256] EMM_LightOverdraw
+  [71800280] EMM_DecalOverdraw
+  [72726192] engine\materials\debug\overdraw_seethrough.mt
+  [72726240] engine\materials\debug\overdraw.mt
+  [77224304] renderstage_overdraw
+  [77264784] renderstage_decal_overdraw
+  [77264848] renderstage_particle_overdraw
+
+--- tickRate (10) ---
+  [74244864] tickRateOverride
+  [74555792] m_tickRate
+  [75048032] VariableTickRateEnabled
+  [75910568] LOD0TickRate
+  [75910600] LOD2TickRate
+  [75910616] LOD1TickRate
+  [75910648] LOD3TickRate
+  [77468352] ServerTargetTickRate
+  [77468376] ClientTargetTickRate
+  [74244864] tickRate
+
+--- BlendMode (10) ---
+  [71738320] PSODescBlendModeWriteMask
+  [71738536] PSODescBlendModeFactor
+  [71738560] PSODescBlendModeOp
+  [71740448] PSODescBlendModeDesc
+  [71740552] m_blendModeDesc
+  [71740552] m_blendMode
+  [72695008] m_blendModeHolesIsIgnore
+  [72695040] m_blendModeColorIsIgnore
+  [72695136] m_blendModeHeightIsNormal
+  [72695168] m_blendModeHeightIsIgnore
+
+--- Bloom (9) ---
+  [71779616] m_allowBloom
+  [72868352] BloomAreaSettings
+  [72868848] m_bloomColorScale
+  [73959920] effectTrackItemBloom
+  [73959944] effectBloomPlayData
+  [77256232] UpdateBloomnEffectContext
+  [77270368] BloomUseCompute
+  [77270464] BloomLuminanceClampFactor
+  [77482952] Rendering/Debug/Postprocess/PureBloom
+
+--- AsyncCompute (4) ---
+  [77220664] Rendering/AsyncCompute
+  [77220674] AsyncCompute
+  [77225600] AsyncComputeDuringShadowmaps
+  [77248432] UseAsyncComputeFFT
+
+--- AnimCommand (3) ---
+  [71890512] PoolAnimCommands
+  [71960032] m_useAnimCommandsForCrowd
+  [71960032] m_useAnimCommands
+
+--- SignalEvent (2) ---
+  [74312192] SignalEvent
+  [74312208] AISignalEvent
+
+--- SkinningData (2) ---
+  [71730008] PoolSkinningData
+  [71761760] PS_InstanceSkinningData
+
+--- ComputeSkinning (1) ---
+  [77221904] CRenderNode_ComputeSkinningAndTangentUpdates
+
+--- fidelityfx (1) ---
+  [80469690] amd_fidelityfx_loader_dx12.dll
+
+--- CopyQueue (1) ---
+  [77507728] CopyQueueUpload
+
+--- LensFlare (1) ---
+  [71795936] LensFlares
+
+--- Denoiser (1) ---
+  [71792464] UseCustomDenoiser
+
+--- queuePriority (1) ---
+  [74257576] m_queuePriority
+
+--- PoseBuffer (1) ---
+  [71938504] animFacialSetup_OneSermoPoseBufferInfo

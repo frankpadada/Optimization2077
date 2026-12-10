@@ -1,0 +1,3 @@
+..\Optimization2077\exe-matched-strings-part2.txt:RenderNode|77221640|CRenderNode_RenderSkinBackDepthForTranslucency
+..\Optimization2077\exe-matched-strings-part3.txt:Decal|71800280|EMM_DecalOverdraw
+..\Optimization2077\exe-matched-strings-part3.txt:decal|77264784|renderstage_decal_overdraw

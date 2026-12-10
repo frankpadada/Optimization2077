@@ -1,0 +1,5 @@
+..\Optimization2077\exe-matched-strings-part2.txt:RenderNode|77221904|CRenderNode_ComputeSkinningAndTangentUpdates
+..\Optimization2077\exe-matched-strings-part2.txt:Instance|71761760|PS_InstanceSkinningData
+..\Optimization2077\exe-matched-strings-part3.txt:Crowd|71960032|m_useAnimCommandsForCrowd
+..\Optimization2077\exe-matched-strings-part3.txt:Pool|71890512|PoolAnimCommands
+..\Optimization2077\exe-matched-strings-part3.txt:Pool|71730008|PoolSkinningData
